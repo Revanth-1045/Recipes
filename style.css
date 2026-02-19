@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(254, 226, 173);
+  font-family: Arial, sans-serif;
+}
+.recipe-name{
+  text-align: center;
+}
+
+.title-image {
+  margin-top: 10px;
+  width: 100%;
+  height: 25vh;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.title-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 47%;
+  display: block;
+}
+
+.content {
+  width: 75%;
+  min-height: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(248, 250, 180);
+  border-radius: 7px;
+  border: 1px solid black;
+}
+
+.recipe-section {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  
+}
+
+.recipe-details {
+  width: 70%;
+  padding: 15px;
+  overflow-y: auto;
+  max-height: 450px;
+  min-height: 0;
+  border-radius: 7px;
+  border: 1px solid black;
+}
+.right-side {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.recipe-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 7px;
+}
+
+.recipe-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  
+}
+
+.image-description {
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.next-recipe {
+  margin-top: 20px;
+  align-self: center;
+  padding: 10px 25px;
+  background-color: rgb(240, 135, 135);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.next-recipe:hover {
+  background-color: rgb(236, 160, 160);
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 1024px) {
+  .content {
+    width: 90%;
+  }
+
+  .recipe-details {
+    width: 65%;
+    border-radius: 7px;
+  }
+
+  .right-side {
+    width: 35%;
+  }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+  .content {
+    width: 95%;
+    height: auto;
+  }
+
+  .recipe-section {
+    flex-direction: column;
+  }
+
+  .recipe-details {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 7px;
+  }
+
+  .right-side {
+    width: 100%;
+  }
+
+  .recipe-image {
+    aspect-ratio: 1 / 1;
+  }
+
+  .next-recipe {
+    width: 100%;
+    margin-top: 25px;
+  }
+}
